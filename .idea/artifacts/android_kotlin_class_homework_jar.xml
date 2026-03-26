@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="android_kotlin_class_homework:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/android_kotlin_class_homework_jar</output-path>
+    <root id="archive" name="android_kotlin_class_homework.jar">
+      <element id="module-output" name="android_kotlin_class_homework" />
+    </root>
+  </artifact>
+</component>
