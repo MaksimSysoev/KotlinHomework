@@ -46,3 +46,6 @@ dependencies {
     androidTestImplementation(libs.androidx.junit)
     androidTestImplementation(libs.androidx.espresso.core)
 }
+
+// В build.gradle.kts (Kotlin DSL)
+tasks.register("prepareKotlinBuildScriptModel") { }

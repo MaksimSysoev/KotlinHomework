@@ -1,9 +1,12 @@
 package com.example.kotlinclasshomework.kotlinClass
 
+import java.util.logging.Level
+import java.util.logging.Logger
+
 open class Employee {
 
     fun work() {
-        println("Усердно работаю")
+        Logger.getGlobal().log(Level.INFO, "Усердно работаю")
     }
 
     open fun haveLunch() {
@@ -40,3 +43,15 @@ class Teamlead : Employee() {
 }
 
 // TODO здесь можно создать новый класс, который будет наследоваться от класса Employee. Не забудьте переопределить методы haveLunch() и goHome()
+
+class JavaProgrammer : Employee() {
+    override fun haveLunch() {
+        super.haveLunch()
+        println("После обеда ещё почилю")
+    }
+
+    override fun goHome() {
+        println("Работаю из дома")
+    }
+
+}
